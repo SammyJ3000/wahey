@@ -12,7 +12,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@vercel/blob": "^2.9.0"
+    "@vercel/blob": "^3.0.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
